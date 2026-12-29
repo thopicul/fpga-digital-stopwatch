@@ -44,7 +44,7 @@ The design was successfully synthesized in Vivado and deployed on a physical FPG
 
 ## Demonstration
 
-[Watch the demonstration video](videos/stopwatch.md)
+[Watch the demonstration video](video/stopwatch.md)
 
 ## Project Context
 
