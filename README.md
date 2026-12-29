@@ -44,7 +44,7 @@ The design was successfully synthesized in Vivado and deployed on a physical FPG
 
 ## Demonstration
 
-[Watch the demonstration video] [here](https://github.com/thopicul/fpga-digital-stopwatch/blob/8fbd7b24016626088b45573d19519d4e19eef529/video/stopwatch.md)
+[Watch the demonstration video](videos/stopwatch.md)
 
 ## Project Context
 
